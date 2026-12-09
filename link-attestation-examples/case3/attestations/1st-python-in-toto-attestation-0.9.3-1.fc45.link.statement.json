@@ -1,0 +1,2439 @@
+{
+  "_type": "https://in-toto.io/Statement/v1",
+  "subject": [
+    {
+      "name": "python-in-toto-attestation-0.9.3-1.fc45.src.rpm",
+      "digest": {
+        "sha256": "195dc93a5f70036d6dd430593a5301f357836136e853dd03bd62ba8603d1bd9f"
+      }
+    },
+    {
+      "name": "python-in-toto-attestation-0.9.3-1.fc45.buildreqs.nosrc.rpm",
+      "digest": {
+        "sha256": "6c136de992f5761963987f37683955194fdee0fb79c8558a9474e10e158a85ef"
+      }
+    }
+  ],
+  "predicateType": "https://in-toto.io/attestation/link/v0.3",
+  "predicate": {
+    "byproducts": [
+      {
+        "name": "buildroot_lock.json",
+        "digest": {
+          "sha256": "d2a288381d5aaa02f456f5335bacf63d83fdbd8cbb4151db413b36ca4b15705d"
+        }
+      }
+    ],
+    "name": "mock-build",
+    "materials": [
+      {
+        "name": "python-in-toto-attestation-0.9.3-1.fc45.src.rpm",
+        "digest": {
+          "sha256": "2b9e53d65d721c5446b4662812e54aa4345cbb5949c44f36f058806d1d661c61"
+        },
+        "annotations": {
+          "role": "source"
+        }
+      },
+      {
+        "name": "R-srpm-macros-1.3.7-3.fc45.noarch.rpm",
+        "digest": {
+          "sha512": "9b366aea140db9a3c696fb2767a9f134f7d136d9d79cc1f07e80d5f232fcccb7b380a5ca97db494f5ba58058d6efd48f1e319323dd04d38994ac89bcb7e9a905",
+          "sha256": "e80b03dec2ffc525d92e8700ca9667d143db818117e99623db0a310067f9795a"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "abseil-cpp-devel-20260526.0-3.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "6106e590fa01fdb90cd1d82d6d8d1646668c520862602d4a39ab01067f2ea4b29939f4dae6e5a8c7287e9223a2173e952375f2e8ff7b207f49ea4404eef79480",
+          "sha256": "035a4b3ded6e9064cd5a0c423bf72cec3ff9d5066fc5fc75065a769b658220b1"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "abseil-cpp-testing-20260526.0-3.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "fab08cc1a4d2d346efb7440287e4337c2468130e1580c5a8e068731782be6f1bf57291b690cc3d0095a63423dc20b7603804283b12d472f327b03365f2a7ab3f",
+          "sha256": "26863b11b1d16c88911aa06706e9fc56db9eb32ace216907e030fa0923bf98ec"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "abseil-cpp-20260526.0-3.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "62afe25080c4a239ae0dd28e18dbd50cd43c2be9766c7c51b108163a16ef5eae977ae82a6bb09c3d6736a871e4c4f9b4778e482165c7dc42f1920786f6601b20",
+          "sha256": "2cc497faab1d53785abf4a6b856069c2cc5012bc25e34caabf597e0c06c94ce6"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "add-determinism-0.7.3-3.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "8799a5be3747d1dfcfc7a569efc1133b804449268609d2b57a1801c7471da1f1226ae6b739282205823636e8e31be6e16de2e4da982f87578f23fd2c4385adc3",
+          "sha256": "2494613e28f0f4410bd373ff25a8c84e3205e4bf6dea1bbff2e8d23c56c97670"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "alternatives-1.33-6.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "c15ae84b28051f10f6458fdd3f6037149d6364ae8434c04bd56accb689daa733100bc99fbffe2e9c50fba3e1facac522eac17448079f43c7e627aeff7c3bde7a",
+          "sha256": "5fbaae6e8c10b96eac629ade37a1932d51e08a21c18706b1cfc0d7ac2f6079aa"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "ansible-srpm-macros-1-22.fc45.noarch.rpm",
+        "digest": {
+          "sha512": "c3f7e2970f518dbb3bfa78fcf843bca0f5d70462ab1a25be63945fd9dc6100cc6376bc3b8fec67a9e778668c3af362027e4b0656e2b84da5d250f42aef2fe5af",
+          "sha256": "baf636ef0b5545d5551c121bcdaadb724d0d7183543ebc0f159f904ac6927bce"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "audit-libs-4.2.2-2.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "c87f1cfeecd449e826156bbfb2cd93c925d9fdea040b365d189910dffaba9b6007278e92d317f080a0539d5fd72e19566be4a14f3bea72a0980e703828741d4b",
+          "sha256": "31124625957253a36ca4133a824179f2e48bf28b864c22889f65d24775ecb1c8"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "updates"
+        }
+      },
+      {
+        "name": "bash-5.3.15-2.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "6f9fcd45987c626e66aaf605d51ad3c1f5629f073ab5862c4b2fbfd2ce590e226ce9f10afc1803b30ca9af4ec55af7e4e3c7a71c8342b317fa7070e7a167634c",
+          "sha256": "ce9bc6c720176a240f30524df7528e207fa41808b3b94dabc0191d01eb72e91a"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "binutils-2.47-1.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "ac2a0821e40d6e210f8fc1e10df2156a8e8143e2f5bcebe825a9bd56de0ccf7b47a40b89d997603235752e9785d964043b35eb7ccc69d77a17367bc88aae17c7",
+          "sha256": "9a3060e6686dd00a239a86e95140816968fa68a782cb385613dea620676c1dfb"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "build-reproducibility-srpm-macros-0.7.3-3.fc45.noarch.rpm",
+        "digest": {
+          "sha512": "a22ef0ca687e281b5d4cfb5216f1d91e5bc349906d34e0e916533be76c46eba3cd1becee676ef3017fdf244a3f622efcc2592a1ac224f733a7b1c752db657acf",
+          "sha256": "9476c29390c8c5c41507382bfc4ad65b263cc7ac52a7e6b4773e5969a72f455e"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "bzip2-libs-1.0.8-24.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "e5fd280830e1edaa0ebbbd33c48961da6ccae0f750102fd344988a2a2ec539f2c5c2da45d0d9c634bf642c1bbfcac5ec9e384385613bb8684136122c6acfc87b",
+          "sha256": "0c4338556b818394570eef963fd183ab2bde7babe277de146f355c7595d36d8a"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "bzip2-1.0.8-24.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "485452fdb9442ebfe1bd1967d43b9474644bfd8eecb56a83e06c53cd9f14ec989d808eb69d36fd814fb07e08c8f908fb1e6f1ae8d1e02cfec89dc7f0f1a6c7b4",
+          "sha256": "3ccf5b4b033119a91a68049cce27868ce2832284746c390a9611a79e5462af0f"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "ca-certificates-2026.2.92_v9.0.319-2.fc45.noarch.rpm",
+        "digest": {
+          "sha512": "a179abadf1d8d74e30d41b4d64f85558894499489b2f03eb3159734566d08aff8f0b91c0252905d199f8ad5fcf38117f26f715b612b1601f8fa954061f58d07a",
+          "sha256": "9cf49468ffb6d5fd5c1954bda5b6a3288db196c1a083a2539ecd8c161ff50dd2"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "cmake-filesystem-4.3.0-7.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "5d6d2580d79c796c881380e5f9f1d3bf9a103cdc77af6341ffdf98d1a907bf56310d6af1ae4616666d10221c31ff371e3cf8bf1744b3531a30f0adc8ba46aabd",
+          "sha256": "f9baaf6f16e202b2a2afbbe62beb67c86c519044e28d99e904f625193cf97179"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "updates"
+        }
+      },
+      {
+        "name": "cmake-srpm-macros-4.3.0-7.fc45.noarch.rpm",
+        "digest": {
+          "sha512": "0f9cd6549cd546ba5e661cfd89688e8acd5f92bef1c3d325f5240be3134d7d25920488344ae05b13628b15c444d1da9409ff35cdfa627cf0017ae7c9b4338e06",
+          "sha256": "754ced4b57ee135ee3cb45b160c1a45e25b820a4ac3d1db23e96ba8502ba0dfb"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "updates"
+        }
+      },
+      {
+        "name": "coreutils-common-9.11-6.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "66d8048cbe1132af9bdd1dc1c1cc8df62175309c3eadf87b789c1caa891ab32b75f8d54d023d38999286375ffb89dac486355a8eb29b14cce603231409de2b14",
+          "sha256": "eadefc42a160d162dd46f60b0ff9e060a679aa01ba3ed7e4f1e204656d032d98"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "coreutils-9.11-6.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "ca6bcba076fcd16fd4b20dff4b66d5c6ae87c847a54c7d3b42faeb2781ba3cd3acd691f8f7d1cbd1ea6ebbd477d19f4561f9be42fd0bc52ac6f092c5755d9d47",
+          "sha256": "e96b8764f09e720b8c6ac629cd4b002b8ef6ff084a68d43cde2eae1bd2471145"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "cpio-2.15-10.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "3de1bafe04169fe990078e6822c4c02468cb8a959c97a399633106f4884af9fa09c45418348fb648e2c3feba0f9dc5f42e7616312b9b3d62825ff2554207627e",
+          "sha256": "e414f2d136f33e9f6ab73a913d58eadad193f3bdee64b3f1583ee5e81d11d4b2"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "crypto-policies-20260713-2.gitc42da77.fc45.noarch.rpm",
+        "digest": {
+          "sha512": "8dac756d5d2c51fad72bb0230a16f3819d689347e9a33db9573fc74a509721853b0970673a66c4d7a6e157f77e72041005b4bff137a92ad5cb0c6571f92857fe",
+          "sha256": "7b441c3f8eb7d841bfb6e882222b46f697295ebbfb17d89312fed84f6795299b"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "curl-8.21.0-12.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "6af21f7aa0da052fd0880a09e8cfc877a5bb6a6de6a5c9ea4793c486e6a425857a20acd83705c795729585ff83d366fbaae2fe802ebe63e68ec6bdf8bc2816e3",
+          "sha256": "ab1e33c058b0cdbb0a506d7b0d5c98e712888d9ca20da53c6ac8ed27b5d78e18"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "updates"
+        }
+      },
+      {
+        "name": "cyrus-sasl-lib-2.1.28-37.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "26c4b2c694e82f4024f7a4e6205334ac78a200c7bcdfce6818be9184be314cac1009f336ba22282af0e711ba14372df7547b9bc150d11b35cc972683f47e46e8",
+          "sha256": "ca81198634a5f7909e7347feafb08fed68e549f311a2a936a00a6160f0694152"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "debugedit-5.4-1.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "82153cb8e0b785adaa3b30c87bc5ae1aad0d170177363fae2e85803c2a0934407fbbd6e1e8fe9d59cca46241a2e007591eaa9fe016c0aac13db647561a11d44e",
+          "sha256": "23763de0365f296372531acc67c3a585c383fd95f01bdceacff8abb8ccf6b5b6"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "updates"
+        }
+      },
+      {
+        "name": "diffutils-3.12-6.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "4932687445dad1a93abc4f1eff651ef5d382fb228e5b065f988e4fa03dd9b9395f5735b6f0fa888ec509ac7a192154c322fef847f425ac667b2f5715b99d18ac",
+          "sha256": "1d6cdb50ce52554f71eb700dfeaf6cc7233dfac8e05b3350296ebb7466c6f83c"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "dwz-0.17-3.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "bf21d5bc11df388fb98d8ddcfeb2d371b4fbfc46a72bbcebbcbe4c1e6b2366c7d27572a24238d78e8e250255c90ce2dcc24b4c069ffc79ad46361725e833590d",
+          "sha256": "cbd5a8e6f1a072976de8537e155fcdfa4873099edb145c89819e237164563ec2"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "ed-1.22.6-1.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "ae6533fc113b38329169d75427ccedc2b76f0c7e5d457903eeb88d2173694f795c222da995ee3897bba9b8ff0396755b34d09247163860d54ba3ee8eda53850e",
+          "sha256": "a33c67c16da14405655743a1b79590de82748b6710d8511ad169ed6762e8a079"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "efi-srpm-macros-6-9.fc45.noarch.rpm",
+        "digest": {
+          "sha512": "84a1e4573bfac333883fced13418b41d9d75b369dc520d40c89d127654d63d42ce2ca4340917052ba5f0aa0102f58fd163fb8ddcbe8c053cd4707094d718f2b9",
+          "sha256": "67a5cc6d095a5ba4073f558f5ce916c594ef7ca046f8bbc1c58563de2bb60bdb"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "elfutils-debuginfod-client-0.197-1.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "b445a6db9eadf8af1062534319d5eb5c3bdf5772eed8726abb32b26e008637e1f49246ad9d5832957ec6d84f1d3f3c976c5a5ef05ba6afb7b948d59ff80d37da",
+          "sha256": "86ca56dc35a1ca90a60ae458f627dbb3f440425ac8d80fa185bb6ebb8ce249df"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "updates"
+        }
+      },
+      {
+        "name": "elfutils-libelf-0.197-1.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "e6ec7079053084a8ba7845640e3c5357755dbc5a433030b7657343abad20c29aaa799aff6b2be0fcb83638c990cf9f3fc00d95c2b8d13210964a08edf3e33551",
+          "sha256": "c74c8a9b5e0b9b4f7a07e0cada0be8fdddabf3718d50f2496f90a00f0f8748bd"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "updates"
+        }
+      },
+      {
+        "name": "elfutils-libs-0.197-1.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "9a17fb3c64ba3f9ee87e881ac1c1eb7ffc55e04eab5c352139a0f2f8e702b9d6341ca8aac09c18f8d03bc9ac3ae522ef740c4fe816709bfad5aa46b756d63874",
+          "sha256": "4a1196bc36a8ddae162d17d8158c52c137a027e7811d643b31da64ab04354bda"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "updates"
+        }
+      },
+      {
+        "name": "elfutils-0.197-1.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "da438fcf416e1a6be956dfd3392c3068b4aa317e62893bf9b5ff9c220b5c9e45145128c4129737a85941443e556023c542f6957a67b698749c87436680f13083",
+          "sha256": "46c498fc255dada98dfb250cfde0cd9c46b0e3e3855df643879db3b04ed23c64"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "updates"
+        }
+      },
+      {
+        "name": "erlang-srpm-macros-0.4.2-1.fc45.noarch.rpm",
+        "digest": {
+          "sha512": "2bca8869e6cdb99070ee0bee54e27dea337a863eb6f608cfc929ccb3437b1d5a3885dc7094b767d144ca0cf6fa7c9faf91df20c7abaa254df6fb34fdf7b06c35",
+          "sha256": "2741c6b8b48512d305202307aaa0a6d739d16bc30df2ec63878c2bc62918c1a9"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "updates"
+        }
+      },
+      {
+        "name": "expat-2.9.0-1.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "9937bf185d49b19f76d1dbc10c3a121ec7b6120dffb6f97f1eafcdfa7c6cef3990106f4771e66f7f1713a5f4f6b034fc11767179945daa7cf75013e614b7dfc7",
+          "sha256": "8e94a14880241d9eff840418124dcee0f862bd18356c85a5212fea4abed93773"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "updates"
+        }
+      },
+      {
+        "name": "fedora-gpg-keys-45-1.noarch.rpm",
+        "digest": {
+          "sha512": "48f6853e8d62b104c7ce103c18414f45b58526f95000d722890d8973b7c218e43d92bd7528709dba2e7d9e12c92386cc7f532f58c7665e12f3b98ca7445f9881",
+          "sha256": "f8cffb2837fd8be0c0ca4ae14aeab0f76ced12a9a4c1088e2481ac2ee9fd8ff1"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "fedora-release-common-45-14.noarch.rpm",
+        "digest": {
+          "sha512": "c71bd9cab7dc1ca41fe275e887cafbfcdc3dce701abc77fe82349997255853e085444064af37889a59a4bcccbc9f291dd80e504b67caafb5947a33b1fe7c343e",
+          "sha256": "af14666990a48d9d90fa307bcb8d47aea854ef73ff1a2596daadc0a166542928"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "updates"
+        }
+      },
+      {
+        "name": "fedora-release-identity-basic-45-14.noarch.rpm",
+        "digest": {
+          "sha512": "583e278abd17f40ea78fe8b1c6c1feee1667658b4ad9a2d3b424db97d7ae1085ed54db82fb7876d6428a2c5a1e18b51f6936b440f8092cdb94666091254ee3a3",
+          "sha256": "72edd77faa3e1f4f77be65ea3cedcc520091db194fca93dcbea6e86d035e7bca"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "updates"
+        }
+      },
+      {
+        "name": "fedora-release-45-14.noarch.rpm",
+        "digest": {
+          "sha512": "be318385031eb9cce09790542ea8fd41a37fd87f768e61f29da209227c77b521b16868d86d2cc477381a6a688b540ccd210e794af3baf9a98e91e40707116a01",
+          "sha256": "4c48a7f0ef086545fde00d5d17d1ad6f55b8769517092a340dde848ef0ff2c9f"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "updates"
+        }
+      },
+      {
+        "name": "fedora-repos-45-1.noarch.rpm",
+        "digest": {
+          "sha512": "a0105b7b734ec453c46ace4628e419b175a4fcc7599f122eaca9a914897ebd51413cbd0e6994d025469adb19f5cd57da1cf1ef9de890557df52c4b3ba2b36586",
+          "sha256": "5f37baa3c133afbfcb774cfc56aa6e0020d6fe97e6ed05accec1522c644586c4"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "file-libs-5.48-3.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "8b1cd308343943f8cbd131075869d6cc9d71fc8e2d6309083acaa8d0e2955bf3bacd446dee5e5ad125b2b06cc8a6c8664836f7ccbf270e2f0facda1d86224af5",
+          "sha256": "1778d0f344f62e006c5b537813868b8c3848f13da7ffdc94e6fc11635d61419c"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "filesystem-srpm-macros-3.18-59.fc45.noarch.rpm",
+        "digest": {
+          "sha512": "e7d77e16c1609cfe2973a7f29f4ff1163ed927593728d4e91049ba482893c24558b248dfe8bb8a4078e4cac7d48d60c465298434862ef4f793f0437b7833b577",
+          "sha256": "997bf36654c74a67552c8fbbbf985178e9688fcf4d141086b99edfb80a198d2a"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "filesystem-3.18-59.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "9840cc9710abacc026cee4a8a6223024506802200240dfc5849c74d479e2b384adccb2a90ec7aa48abce5b26b078f8df391fc8ffd032463260926b63814503f9",
+          "sha256": "6361f7541d99ef98ad96d7b85833894ae291e0be966ceb92d1d873cca62da0fc"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "file-5.48-3.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "9b374e8cf5610faaed358a23f18c5d4965e28758b3d82854a810fadd9e734c456a4785f8052a3616d373de6e6f60e4a3fc2a9257556c94f492cdc4a95fde30b1",
+          "sha256": "5acf10f9d7244f5e07b31eb0aeeaa3e8fe9037e5bfb510c6424ca6d2b4c55d90"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "findutils-4.11.0-2.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "eb4e73887596a2d5427aff6a600c05a617c23c12e16e6e1e86f80c0fae578fd9b7a41149cedc8fd4abd78dd96d530f20c0795df76bd3d0886097aa79fc50b267",
+          "sha256": "bcbee960f291c72f7422d1e750374716c335f8cda6ddbbc061e76d624413f85e"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "fips-provider-1.5.3-2.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "f7658d850a28e5ba139f00cfda9217d5d4468aa8e69a47e3c8e179dbe790a301268afff0328d7b91a0f5a938515236071c963c5931cade5cfa0fc6a8fd6dc726",
+          "sha256": "f25d9aad8b0b1913512ab1acc0929797c1b1bd57e2a54063a82ec88d46f19be5"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "updates"
+        }
+      },
+      {
+        "name": "fonts-srpm-macros-5.0.0-4.fc45.noarch.rpm",
+        "digest": {
+          "sha512": "1382f206f3787986c09420eaa4fe1af78af03c7abb1521ddf4280d8632abb5e2e1631383a84277948dae6a301c13d3f47df082ec658e618748817bf7b185c522",
+          "sha256": "db07eef2d7b9c8f3e8518d8212b7ab0198a088d314b538cb125e17cd30d282af"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "forge-srpm-macros-0.4.0-5.fc45.noarch.rpm",
+        "digest": {
+          "sha512": "e855773e96243bff2a50abc5a15c6f5b1959481e438b5381fe81a08cdf9bae0c152b955ee59c33f4ddd74d4cf99c335e5b3d85b66fa25af24ca0725be8319b52",
+          "sha256": "cf58d9dbf2e13c11b5004c19353f30c4f6860687ac43953fcdea7ccafb2535b3"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "fpc-srpm-macros-1.3-17.fc45.noarch.rpm",
+        "digest": {
+          "sha512": "1610915c503d785cbb10cce04cf4b306ee0b83161c19e29ec8a6022f70e622bad33cd63ba76864cdbab9efb341df2b5313346e2b99e069d7eb10ae594e740a69",
+          "sha256": "9ed9a5534637cf37a8b59dcc6641fa93fca6af469dca15c9be2025912856902c"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "gap-srpm-macros-2-3.fc45.noarch.rpm",
+        "digest": {
+          "sha512": "1cd313d71adcfbcecff9c74d46d5aac868f32f5b146b40b29e8a2ac0669fdc4e01e04ce04cfa8774406beaaab3ceb8841d4fe11499faa007da55673c38f0ba5d",
+          "sha256": "d9b70c2ee43b4a902fff11a5f132796f164c229b0597067b76946110c662d7c4"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "gawk-5.4.1-1.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "c7ee1dd3357133138a3610485c8d04930d3330f1a52d9ba783574c2f8396adb19d0a5c0621f8c3d15be93fc193a8424fe6e8465e9c21663260db74a2ee9e9f60",
+          "sha256": "99745fc23887a69dd516ce3903f61d4d71992a4817d1d31e54337d532beeca7e"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "gdb-minimal-18.1-1.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "c6bfcd1bc9fde5b7eaac31b41ec906612d3c3fb4de6996ac39d6559693e372fa335d3f34b00c94bb85f037a4355f4641dacac9c74c001d50f5e4f38555aa5e6e",
+          "sha256": "7daacb46e6bb25bddc7a90f0d6e675420b3bf1b49d818ad6ffeaaca6f75602b9"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "updates"
+        }
+      },
+      {
+        "name": "gdbm-libs-1.23-12.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "568bc2eea8991196a06a18742685227626502bbe8e4b8667e8e8dcd1d3ea5ce06ad6d11977a20e98b778ff40c58b524e4ab153e02e3468a044f5074d34bb8d3c",
+          "sha256": "59e0f495ad41dee439f4cbaf192d00a195aead6cfc4ff2524730fec050f7c46e"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "ghc-srpm-macros-1.10-2.fc45.noarch.rpm",
+        "digest": {
+          "sha512": "0eb1c1cd2ce3e8907f4ccc6f4c16c4b2b94d2907532669b56506f09212d720e0ee7e5f7ca9eceadc70d9661f7de7fa5168644e326e62451665a5084a6b23165e",
+          "sha256": "ba32e62acc048c6686d47157d34886fa5e5d6d535b4c5763cf84643f79e70d56"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "glibc-common-2.44-2.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "8f2fdb116e9f8e5bb6ad921df1bca38e1ebe8c6f606892ebcc002b9ba2876519466b2c8d2f77b2c64567613d5e00c9ff10aeb016f1a55680f4f84503bf714d35",
+          "sha256": "df314456af481691c0212028dfd000a51a8ee9c51a3ef2fc4e67d136ec457e5c"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "updates"
+        }
+      },
+      {
+        "name": "glibc-gconv-extra-2.44-2.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "808be740baf017f1288a1f44113e12abba3ac76c3686b2b6696b7d1c1916926102ed2c8377fe577bf8e9f2fbddbfc3bc932be4faf7725524e014bf53503573f9",
+          "sha256": "7e9fac7dd85d15f70486c0f69d2df01df5d8ae065a2f1079fd5f40eee908e714"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "updates"
+        }
+      },
+      {
+        "name": "glibc-minimal-langpack-2.44-2.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "df680759f9f3bf496fbd3ba060bb87da0f281dd8a45a5b0d43bdcfb835a857b292718a08dee54b27ace3da10f863afd3d53dda08aac07d4e44b9c772ebec8994",
+          "sha256": "a33df1c38aeaec9a07a16e3a762f77242086c8ecb8c17b493d4a83f8c2c481c2"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "updates"
+        }
+      },
+      {
+        "name": "glibc-2.44-2.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "913bd8edbe2e7eaee3e6c06f9c7145877001dd62e834716e5a9dbea4dcc6e34231c2ae237609ec54e5f8adcfdc410d7cba1d09d2d376a80e44d8cd7b0fa390c8",
+          "sha256": "8d6ec366a92f423acdc112c722b6ee9f81723fbcc6d60615401a09ec7fd0b007"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "updates"
+        }
+      },
+      {
+        "name": "gmock-1.17.0-3.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "acc12c532dbc37c959045fd3dbf1da908691c271902a977daacd0d314d29b9cde42eb249161277da8ffffb4570e6192b8f54515b396fdfb043a9a539671081fe",
+          "sha256": "96d34e8513476ba04fdd8249b0e63f00bdbe9f260b588253625e59dbcc2a900a"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "gmp-6.3.0-6.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "c5829bed728d36d210dd8b50a726272c9b355ca19fd7e1f5ced6d14f183a8f166a114de0b569e5b56b542dd7390d3499e41681839dcf22d6d341af7153660891",
+          "sha256": "434884021f2e95f464950b6af962c79e7b3e9f3a89a17bc6a3e6307a555746f7"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "gnat-srpm-macros-7-3.fc45.noarch.rpm",
+        "digest": {
+          "sha512": "6300ddaf7d4cc751ff9184846f0fe5b73874bc6efefd3a1a0c8d627e325c2e55a04c33fab94ea63ff8b797b970d845d37893ee92ddd73d64a43638e403a6c3b9",
+          "sha256": "1661266fa47f369bbe65321cd25b29a20b45c9f8313105f7a1d0d3c791e4fd55"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "gnome-srpm-macros-1.0-2.fc45.noarch.rpm",
+        "digest": {
+          "sha512": "9e2ea4adf8e9733c334888413ad72e472d9ef4921ede11fae32b5d7800e0d745b2867a1525d1a7ba185dae717044745273f0c312faa0605e6836c3ce06e6185a",
+          "sha256": "6961d447327ee77c549850822aff95e30a9298eb896ccc41bbc9bc5050031898"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "gnulib-l10n-20241231-4.fc45.noarch.rpm",
+        "digest": {
+          "sha512": "229472ab9fa49d2ef49a79ad017dd0e5df81f114f6a314fbce9c5caef435231ac526aedbd173084147ff41f359d59c027f3d7e04207bb758d21647ea3abe593c",
+          "sha256": "ee3eb3c4666d0f9ace378dd9dd7c90c9a78e0c4628974dbd2576ca4b5a9e6345"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "gnupg2-dirmngr-2.4.9-18.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "f6d05ee80e0cc42460ade60d9e71944fb14dabc1401f1ba52341abeb278b0e5f6610a07717ba156c58c695d4d048ecd20182d4c54e8a82d52ea4a68d6cb78fe1",
+          "sha256": "9b488a17221817ae2ebd13e768c224bb7fe73c533d38a3e2095770a93eb3e2b0"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "gnupg2-gpg-agent-2.4.9-18.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "123929d7af66d53bddc286fc19777783a20518a141bbc97dd86958bc4e6ea1793af7798f4959b1a1ca8a4455ce7916f5991d5366dd150fb2a6fb33ee4479dba6",
+          "sha256": "6894968395b53a09a814206e2f87017d66c7f9fa9c2d8240149cfda9b7e6f6a4"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "gnupg2-gpgconf-2.4.9-18.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "b9053e8af8ce82a9eeb0bd2251470edee150016accbbf318dbadf1ba7fd79e1c6ed57c49c81b8adf86e5ccc7f2b51067655699b0364a368dca13e14b022db769",
+          "sha256": "2b97aada62efc0eee919a8502a932253ab17277520f931a66f67e2cd51cfd420"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "gnupg2-keyboxd-2.4.9-18.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "65abc7e3fa047928552a46ec06fd57f8249501146a65e391740644f77a6ec76cec46dd7f06c6c11e6d79d5a3eaea8ce7d10fd48d79f634c4e97fc856d30fc969",
+          "sha256": "fe620386e8735d7da9a741d29e9e02f64b5d6e8cff8792bdadcbd5bb738e51e9"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "gnupg2-verify-2.4.9-18.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "db0f9b493c3fa26e93d24c663bcbd0e727285ff041ef7f84da60160deb4920642eaac887c1556f17ebd5289ce66cc33e113433ea77516dd360bb682bf1e39ce3",
+          "sha256": "95f5fa0b523c2e37e899848ca6348d302016ee679e4bc06fb8552552652c507a"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "gnupg2-2.4.9-18.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "9b0272554624e788f070c8a5cfb081b05866b9912dd3d30dd61c7f9bc1dd376cc5ad4b937f59572c98d6ccff6b7ad3c10f4efc65ff1ea23f82f6f6d88e726fc2",
+          "sha256": "7dcf84c84611a18ada1154f4f35861245e6967cc0babeccde56cf856df6f9f36"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "gnutls-3.8.14-1.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "39a30912ea18cb85fc954820214bfc8ad2d3df99427dcc684d821baa8dcc8e02a784dc009e3c4d2510c2ca4c1619ca91dfba69a7a7a1d4db5d52d9acd49eef9a",
+          "sha256": "867a08c43e07eb13e00e9b402965d2e3cb7acb994377037531342e5597374ee0"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "updates"
+        }
+      },
+      {
+        "name": "go-srpm-macros-3.8.0-3.fc45.noarch.rpm",
+        "digest": {
+          "sha512": "82ee46d21db702424208df8fb243e5e7d02553fcc86c55d3db6862592d1aa42f3cbea4301dddfcfbd0766fbdd9ed0ce180901793dee0091a3839fd5004e987aa",
+          "sha256": "bb5d4a1f2c6055f6d73ed184f59b6cc35a9294aa2b035437ecc4cfacb476104f"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "gpgverify-2.2-5.fc45.noarch.rpm",
+        "digest": {
+          "sha512": "5137dff64f7ef5877bb251911c3318d60b958a5e295c720de175a95124afb87499dad3981216b9d0396d5add2e48716cc92be9051eee174f87a9ac9a692a2311",
+          "sha256": "89c00ade3314367729c7e4ae61688a0b290e08ee468e53c0d4afc6a5b789037c"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "grep-3.12-4.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "03d77774fde9d526a22f8ac24d6e79ae2feb1bc2e16b1872e91d0800814b297f5df4a0a18918754ba5b380be099de00f9554e92fdaca24f496d384bb1265f4ff",
+          "sha256": "971b2232e26262722167f729f645760f42147f0b1c8840cb2b26062590ec192b"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "gtest-1.17.0-3.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "baba843f4d397df3dd0e333e5a9b3015d582729ccb4782e025d9b0ec195313f17cac7bf831c8e3e29ac062f8ee8e1e555bd88db00b3d361ac4f1bdfd1ba82f88",
+          "sha256": "9ff56a56a8c8d82b356b7f212e7cb5d9deb58f1f09afcda1c2ec48f86c9cbd1a"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "gzip-1.14-4.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "27c21f6b2155744370ea9486702a985bdf8892955260ae6a6e5e6cfc2d434e18ea74ad09cf3ad0b3df3442fd7ba7c8e6e8b7632fe2bb5a36ab93a4a433c57ad9",
+          "sha256": "246df3e97d33d5d346642c96cdd10e3fe717834f170cb6a415a1238ae1d80bf9"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "ima-evm-utils-libs-1.7-1.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "bce4be2f761f691a894727f98a5ce154c87ac7afcc36fb217755a9d478e95417671a0f35d79236bd3582f5f92f86af6ce65cc73485f82cef3235788b5788ce6a",
+          "sha256": "9c01824800112b66939ad12df11081227f80b89b25dc55843563f75d3c85d815"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "updates"
+        }
+      },
+      {
+        "name": "info-7.3-3.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "7aacf375e25d642734e3efc7aff0d9c15d0017eb9098e836de92cbc49eb060403022b207974c7e2be56da31b4688e4ceba02860ed453cd925d4aa96ea881d2b4",
+          "sha256": "23f1a9bb1ec09fcff328ab9391bed5480eab4d7ef33efb12af96a72636572f9e"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "jansson-2.14-5.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "573ede798de26a7c20f422db7c97878b8d9fe06b2719b2b04fc1f42ee6b9bd79be0bf63725418a042a25dc679f711bc31a8ffdf0130d6d9ef1895c20f8e28451",
+          "sha256": "d393130f4ee3fbad5cf67182f1df314db098806613efbac52af17d73ed0414ae"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "java-srpm-macros-1-9.fc45.noarch.rpm",
+        "digest": {
+          "sha512": "6da1822bd2224982061c220686ccd7e424a5599d3b90eff6456732d899daebd9155fdef9a2d77af9c062c0abae2ffb7154a5bade74ede7f76b228d41c32df6a1",
+          "sha256": "899bfeb15f3379579b581e5714071db5a03f49faaad272f9ce02ef3799b418d0"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "json-c-0.18-9.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "5f8877928adff9b3d0d387f14802bb5fe8a40bcc2f7063005a2fa7b5ddcf72f5e6790d6a2cf495dd3bc653572098e8ce3b9f07b0d3cac63a19fe84e4d7fde2b4",
+          "sha256": "c55efa43359d11e4d987819a6a2c52032b35c1a4d56b97c9e251f211ed5205ad"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "kernel-srpm-macros-1.0-30.fc45.noarch.rpm",
+        "digest": {
+          "sha512": "16c8cc2b6a9780542df9cee3f8089f46400b1f2ac2e29c491204b606699c36556bb0f193980f238cdad079215c7e368d0648aadac0f2411ea6f46d334c80e2c9",
+          "sha256": "5a02e601fc156f752acf7f4636f690de136196f5a737a5a7a6c21454929ec351"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "keyutils-libs-1.6.3-8.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "dcb0ded65d5094066016e7aa273f1767c617f1dabd09056c6502304810bcb220dfc47b100ecca0dd7f8e339c4d9f84a7c526edcf942ed4d3002bb233364afe05",
+          "sha256": "37c056b41062fa9b62355a03ac63cf923776625410f98b81a62ecef7f68b8037"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "krb5-libs-1.22.3-1.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "47c8947cfd0e15be259f96bbf089ca0b8bc22390dc9aaa8b2f86374d16f730ad9fc0d3fe5694fda8ddb6daf71fd868002eeb583f7119311647a5f5e35a195e02",
+          "sha256": "4d9888a8c1e116a3e8c7ac20882d5749a6e9a3e9e8afcea1113837e4f2317a4c"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "updates"
+        }
+      },
+      {
+        "name": "libacl-2.4.0-2.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "95f4a448d50373e0dca0e43925a30e7e6c4afa498fb155c392c2519dcba2f2d5edb3e3db2382d476398860d5620f5373d58887a8373ef4c7f787a21804408e13",
+          "sha256": "0ae11932439d7afa832ff7776959c895cb61e03423e747426ae0a84d87afabfc"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "libarchive-3.8.9-2.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "907a7aae6357544e497ada8da30c2474cf26235b3389f29199cfd2d056940750cf983568b2e0dfbce5e0cbb43a81fdc57a46c46d099256b0c9120a9d58232c90",
+          "sha256": "851f4ac0eb4d1d252223130255218367e7ee3bff7fe6f5af26690a76a3090070"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "libassuan-2.5.7-6.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "388d5d0c2df811ba3c13d3bb2938163b1b684b716f631a758195096f21e6b4f08af2284ef880aa3641481237fbc9b9e79bb39228a7fe7538bfa99f5d9e09ddd4",
+          "sha256": "58de93e6c2a72b46915fcc8800f9ba2e56ea1926cd308cba9deef325d6e6cf14"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "libattr-2.6.0-2.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "9d1fcee6a0904c746bca82a14f78f58ae21f2a0f728830bdf0de84a7daceb0c0c2d4521f61344612c7ffcca35d9ec8eb17e0e1970bc7261617c2c28a64b8b5e2",
+          "sha256": "d9dcd3af22ea29b6cc5a7713385bc2fcd5841f26727ee6b569249ee6af28fbe3"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "libblkid-2.42.4-1.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "a4c6697651f217b5c2d57d85c4dc58cb1f29d42256b488bae685040e478947965a1a4057063c685f79cfc72a7c63e4db5b79a23c0b4f51e5e83e9e6d4045514e",
+          "sha256": "731b02839a01b9b92486cecf3d10e3bb2043a4790ff126103b639d16a648e28e"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "libbrotli-1.2.1-1.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "18b0747bff856d52403bf892f0beb31d40747e792999db3979595d700757e8a85c748ef2ecbf0ede7f5c51503df5cebfad9912a429c29403a7330786ca4cc519",
+          "sha256": "ab95c31b5c0d88605b0d03fe78663d8521524d078f12fba1d9ef260a4febdf75"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "libcap-ng-1.0-1.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "390d1126fb077931024a8c54e8656ca5c96f893cdc997c8bf6e6c6ccc2c6f40c4c020a839360d3939a59258a975424575fb2b0b429372fdac3d0eb296424efef",
+          "sha256": "7668ea01a5d7d00533fbfc673858f2582f9b951b2a760af73523bfff87728dc7"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "updates"
+        }
+      },
+      {
+        "name": "libcap-2.78-2.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "431750969d0ea36990881fbc767684a7d7b4ce8a2158a6003d326b04bb6160a738fa8636572a9ea8fec2a1ba6ab0db355df72d2c8398f4ae83c1a0e0e4e15c22",
+          "sha256": "f8157b98f9c406247e8bba0af7acdbeb7034ff4796f329d778f4995ba9c7efaa"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "libcbor-0.14.0-3.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "6fcdc3cfd501694e06e8db656b62cc44747d2e19f7b4f27f64b949aff63a98d1997c61045e79f8e47f129978e9752d73fa2476ae3f33831132a9703165eb3caf",
+          "sha256": "4aa0a66958124359269063f7268a1b5741ee1c6332b2078f5930a6b5a1686e8c"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "libcom_err-1.47.4-2.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "7234e63944427876748c2102a2fda34f88ef12f2709010da6f8013123d8497fb5a6065587dd02774ab5ad64d393750e1e5445a1bdfe2e659af8725a23cc041d8",
+          "sha256": "95fde4bcc30c61dd5474687e2d27bb3deb4ad072dbc31581ef9f2b95df023532"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "libcurl-8.21.0-12.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "e7af22aab72e31eb8ab21ad97c1914fbaa04dfdda412049ea3e44e8cb1672a09a222d63f0a3ed073c393cd5cba99bcb10d429321ed882703cd06657cc66ed3c8",
+          "sha256": "613932631e5596a6baf127cf29ba04a88f86826f98fe6864f2018c0db07874b7"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "updates"
+        }
+      },
+      {
+        "name": "libeconf-0.7.9-4.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "33a01bbeab9854060d48eff0b8658f9237733d827aa84968a3c4de061b3cf8966042a99e15702bb95f2caac5a088aaa10b410e8d03e0c4fe4e0f0cfaf1ef4663",
+          "sha256": "7d326e404f4f8a7065f2f10a158a42e90835c53a23ecabb6e954fe3096b2ad97"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "libevent-2.1.13-1.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "ef7814693ea9118dae9491e62a91ec8a8537f2eb5125b1b66f6618f13eb6b5791b53263ceab125f119a1b001c8934258cd65d1232669d37f521de246287ec913",
+          "sha256": "c39698953327e53a5de2f703d4c6d8063e3580cc74dee3e14125319bfc204c6b"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "libfdisk-2.42.4-1.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "c86c707b7dce5f12757704d9e7b0329768f36dda0187b52615dd1dcaa58e25118fc887becdb762732a880301afe6c75cef2675857d1ab81dcd904637e0e035cc",
+          "sha256": "79b0936d99edc3929da67bee959d6b685aee14fede80979c7de11c0e7ec0f1a3"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "libffi-3.5.2-3.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "9984587a23aacb9f8f1c02da1bc3c9d598c58f4a09f03a55a00aae12093c2986f2e763df5e91c9eff7f3717e69e8a1fc253d35200ada1c23344002fc936a70c2",
+          "sha256": "e8c4cf4b1747f677b98e9f195c14c6abc8d70f1154d0d03f4d5cdeb110a77698"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "libfido2-1.17.0-6.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "3330b046095909680790c142be4f351272ed650687f8a232fa8fcd41c32791d20e35d60822368dedd3efd2865eb7f8799a5400a82b5f6d96e2f0497349c8cbc4",
+          "sha256": "89eeea9bbd12ae8f45f37ccfc09fbc55fc7aff3a7fcea28de89e1933e0510762"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "updates"
+        }
+      },
+      {
+        "name": "libfsverity-1.7-4.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "5d873210bd745815cdd5549bd8c6be0d28b606b5b6cfa321e91d923ee71046602f9b698a3444c5960416ac165347d605a8035af22ebbfb34b4a991a2cec201ed",
+          "sha256": "19aabc92f6d4a7f5e58e5138408b432f73c2a0fe78f0eb390bcad981e283776c"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "libgcc-16.2.1-3.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "238be4796d09924fc3d8f6083445ad7f25e0dca4de8380f9a7394f961ccaa1b93ec920444740274d4097cda98f5b798d95f96b6383deda71efe8d936d9e6d356",
+          "sha256": "57fc410c4b5939d5f85d42f90c5f0ab3514dbb74c965de1de7e3ac0d1374d606"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "updates"
+        }
+      },
+      {
+        "name": "libgcrypt-1.12.2-2.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "40ebba4e4d0f0e47eba151312aab72718ca10dbd869d43ff8c052cbe5bad79efb5f3b96f6183584260997c99c90c878a111498aa01c6f2b33cb533ead12ff0a7",
+          "sha256": "07c29cd01c4f5eabb0450cd0a971a9311f18f1b5353e95df746409dae0ff8321"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "libgomp-16.2.1-3.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "72f96af6162b3e6764ac3ecef2e0725f480b0a254143fd641b16278ae45676ccc4717e4b090d07ebbbb211d8cfe5ab3fda556a8d4f542cd7bab54e727e5c2bb4",
+          "sha256": "33fb75d8b41fe17386154e07ce4e1d181ef16ea59edef254e90a69ecfaf911e1"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "updates"
+        }
+      },
+      {
+        "name": "libgpg-error-1.61-2.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "9ec7959ca104b8a16173bfc33d5c0da5b75a1f9f5ce714a677e064f0d68e2e5c11cce6219b288ca90c3625ef096abc32a1aeda822ab19f33d0c0cc60eb670bb3",
+          "sha256": "e6bbbcb2a73758e675a2dc799ca6dfc9c59ab338c20f5778e73d8669b078b04a"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "libidn2-2.3.8-4.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "541426bdebfb1b031dfe9459f618ea986985c0db36bba76a99ffb6630f8bb555cc18fa1aaa9930c7a2b1da6a453e5666ba8d258790c03d6db92cd2a5198fecc5",
+          "sha256": "292b62009f71cc0bebfd8f1087397d507a4932ae3d081d8a1fb1b79f34705569"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "libksba-1.8.0-3.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "60573066a2124e219cb09e2977815bc03a2b055e23fc5b5ab96aa7d141f307a505c549e05dc2d806e61dc87893c339ed1206f416e869dd68b5dfd44b6139393a",
+          "sha256": "ad49f5be91420f848befab4eabb97b7824677ec81e035d876fff9fb2450749ac"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "liblastlog2-2.42.4-1.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "6dfab78ff2cecf06e9e87a0f1d16552338ba73796f0125245ff821c6e2f1d2cf366af623c82011bf63917505a87e8dc247168d293d6f6fc7cc0fadd7daacca9e",
+          "sha256": "8df2c04757f6a2a5ee32726dbc3e4a0eca43236b7a964fc8cee796b8a8c6b607"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "libmount-2.42.4-1.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "ccaa78816b56dfaa6746f7fe43f3824741756f06a94329343117e0127ece4b3fad020cc437861b5042cc568e9c327957404a06e26fccb1b09f9579d8feb5f3d7",
+          "sha256": "caa1091d72eb831047655ab27b834d194e2690993af619444d0139b11e51a200"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "libnghttp2-1.69.0-6.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "a9889ed36306dd8f6d871bf6e1d6a5159a47800296ea541862a93f83b33991ad6089160117eeee99e6905045426a028644e7154dccfeda8ab593b9ef822ef42a",
+          "sha256": "4ad405fa966df0d1ba6602d4a7d205b9bbf0e54d369a9b96ce26d45c0a91e168"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "libnghttp3-1.19.0-1.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "f3d6076cbc7737f100231d0f4484a52eaac840bb5fa1414879469b035b8198b4ef51488b6ebed4f5280b3098badc7e0a1966a58aa69219a8975d32c4c56da97d",
+          "sha256": "310e0375cab96d116afdc61f8b425233c799dbedd36dc903f5fc3e188095f3ff"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "updates"
+        }
+      },
+      {
+        "name": "libpfm-4.14.1-2.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "89f7ef5f610c2ad54da3c91e4c8f0af78c3b0926fa0f3b46b7d15d1cd1ff568da82a4e6fd74e901ce4d45a71c6934e2dd8f647813bdcf2bddf43aaa41d821843",
+          "sha256": "5b35a8b4eb160b8551459cea06ff87c9f8dbb16f873bb55785988e06a295385d"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "updates"
+        }
+      },
+      {
+        "name": "libpkgconf-2.5.1-2.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "720a1b88c5d795820f9add66b6807085046fd443fb844b72f9c8383487802d6bf12260ba594ca34077bd9a4a9293a270032c5aaaf30f0ecaa72d29173c33f42f",
+          "sha256": "cfe3f1989193d1bdb3785cf9621eb5b100c16671c37bbad7928b41e9f30053f5"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "libpsl-0.23.1-1.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "93c06d4d934e5ee023a42a5e89d8d731717122266695ba97a9058ee284f5a56bb17124c49391adffde5f43d7700361d8b572e9f5e4828d4bfa5579a180889095",
+          "sha256": "82762074632ee1e59a01ebd14ca1ab9afbebeae8167b50350eebcccebbaffabc"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "libselinux-utils-3.11-5.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "e945d12408935a6c7d5a3a966b4cfe7109311ed4e41c95d7ff59ddd2760b7000815a71bc386378f29a40cdce49bee3130c4af26dce237305f5bd03e5873685f0",
+          "sha256": "1a5aafb9d81997c4b03ea9af34070b1100177c5c6849279a43576b36f3d021d1"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "libselinux-3.11-5.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "ad9c76930339b206c8d69e285add9d8265da356423bcd05a9896446194ee15758cec2736897686a045997d3b141ec8459c22746e72769dde2bc3e45ab166837e",
+          "sha256": "6420804a2eea7da60854ae14098c1b5c76bb44cda550abe2cf7962208097f23b"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "libsemanage-3.11-4.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "dfc96d3a252a7d632692e7a2c1d7956163d55ec6084e668d016f87a2e2f50341c82a4ffbc520e1e0c7f92afe303d32ab7613d0470a85e9ffa9848c91a7a1064a",
+          "sha256": "6a88f803667defd43978514f004592215d35c59ec067d50fbf603c3e4d4ab945"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "libsepol-3.11-2.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "cafdf34f5c279ded8d1cd773a468b56ecf6b16bdb7ebb8e9494b897b477cf7cef582ff3fc47489c676dd9001b681b2fbd72fcacbe0c8e0d924c5202f913036d1",
+          "sha256": "a1d3b04ff03dcc8314a068b4655af175d0301e74a3e6a852ea9880beb62ff4bc"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "libsmartcols-2.42.4-1.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "aa161440ad547c7df17ce2ba0a89490596711e8ed761356725026f7dc313f4b8d5e52ce2c7072c60290f555a0d8c1074897715b8cb7624049274851f2ab98589",
+          "sha256": "f8d6f9d234134bf4dca5c7faaeef5d1653f6d210db3c1e303d6cbee38edb0daa"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "libssh-config-0.12.2-1.fc45.noarch.rpm",
+        "digest": {
+          "sha512": "91cf3a08b6a5fc17aec56e86716773a5ec659c234b817e9241b5471ca4e2c7bcc75e844149bf06484444c56eb69248df47f1fce0207218beacb0ca27acfda815",
+          "sha256": "d654504f74f363981af23e09f5138ad1be39fe275e43ce454b1d81207e235647"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "libssh-0.12.2-1.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "085b28c607d6c763d25b7e9c43d7c6d18aa731ee1ff414b9e4d6a69c16a3795959ef2061101f3272c265b9cb4569e7ffeee87e268e55c580774fa7082143671e",
+          "sha256": "cefb9aefcfb623b82e9d52f81d077f8b87bbed2897bcead7a7829355a1b66e7c"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "libstdc++-16.2.1-3.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "db2c7151632335dcbd61ffc60f4d5ad3902f2f677511acf53fe7d104a68771e0639ffd5f63ed1bcb4bd6874cdb8b0b73408e2a437e5830531054b03e76f561e5",
+          "sha256": "c4256a01fab863cecadd3aaf24b015902ac4f3b841924550d788017e28aa2d9a"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "updates"
+        }
+      },
+      {
+        "name": "libtasn1-4.21.0-2.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "a92f5f7fa516bed5c73e7d50415a0cf931aaead16ba1e38627eac820433c306717f6ca9bd57057f7729db1b577efb4e1b7ba69edc763bf2f4f916ba9a8db8ae0",
+          "sha256": "d61fcf0d0690a5ab8de48578e5e5d09356c8cf7ae0d729704f680b090ecfdc78"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "libtool-ltdl-2.5.4-11.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "eba053eebb766f8b0dc62344a5df41b916600dd04127fda428e36f73b9403e538bc2c31f09310733f740122c47d1049972b449c004313e184cc28d85be6cce50",
+          "sha256": "606fc1533a11b9afa0a6cbcf08dac877921047eb3802d7cef58da2371ef770ef"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "libunistring-1.1-12.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "3e47b56e3d266ad9c5855af93f63d457203c58bf2be80a4728cd8e70d30f64da19d74f46c0b474ef64b131bedd44430ae2b1dea79c0494261292742f5dfea8e9",
+          "sha256": "6b59f73f3bb61694af9009c8925324b82dba7f957937eeadf6ed4ea58fc376a9"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "libusb1-1.0.30-2.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "9952f521b3cad01ac08a1506baed24797b322304c11342c6f8b451341a9fcbec7ad127c185c964158c27c87bd79ec06bb68191a46eb905c8d81e07ab2ffa7070",
+          "sha256": "1921b9c3f45047544675199f5608e7297cb7b25b53316fced850d35a56a3a9bc"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "libuuid-2.42.4-1.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "bdb44b08c57411f2deec0532b8801d414a02cc28687e4e8659a1b8665e34b91193b04a16fbe2a3dcba88f34e45392598e1be2692bb570b6228e576319c00de6f",
+          "sha256": "402222d9876b2dbebeffc85c995ce06669c70d1a12082cd67003e17ace1ddf5a"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "libverto-0.3.2-13.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "ff80a8d03d589718be27d2276bae9daba7d3b47cb12d802b517ce4fb83394fbe58465e1455e94d0fb53fb220e310744e059c53d502d14d39d96f1ce3e67f2f4e",
+          "sha256": "ca11dc4d365f61ec2cc5a463b629311c0f58f97903497c9f760e0b410f96fbc8"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "libxcrypt-4.5.2-4.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "de2bb64012f0cbe955d8e7d00db3555f5981e47abd470068e181371533a4628519649122224d08a61c7ab9eed40538cf48270a7fa0e55389cd14ac1d0cc53544",
+          "sha256": "e1734d4aa06b440582bcca6f6f6769f0ac303d3ac59eee4bcc7ec3414c60de98"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "libxml2-2.15.4-1.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "0ae8bba54ba830015f3b1531e915977b78045490156ec0b4db76e298c9048d1be6174c9ca2a3ef03496974c67a422eebaeafe24873691cee6e756206a9341605",
+          "sha256": "7c21dbf8e1dde792c35687b9a340b398b4640b1e2633a87cf6026975fd659456"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "libzstd-1.6.0-1.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "776221a0b50ebe4c5d7f2ad4f8b9f233ec38f4b76b9d591d6d7a521010436a6840a694c79a34fd34a44ceb94c56c6de36a8d8e4dafda471121092edfd94b7606",
+          "sha256": "53be9e9c4553ab13559847b9582787452cc4b43eecda4cf891a81d641bcc9ab2"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "updates"
+        }
+      },
+      {
+        "name": "linkdupes-0.7.3-3.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "ba5c0a166a0d4326fd3b124443ba83de6d6cf70e34f8a101db4387984bca2d90941e9a19fe619de15e64a3b33ca3718f6d40a5139f5e2c836e3502aba97a0b5f",
+          "sha256": "98559f70930cc1c414e4ea28f778bc1e7b21f0f87b321dc870a6a299f53ac4e2"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "lua-libs-5.5.1-2.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "6ea8857e7c6aa64f9fab96f28c90917531afbc24aa64b43d988557c00d75197ee92e6a89d530efa5307070691ffb728a497b28964b9b567008f867251a199bec",
+          "sha256": "e9ee9c213a41a9ebb63c4c5c4edf83f11de212c383c5a1997add13d4823916f1"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "lua-srpm-macros-1-18.fc45.noarch.rpm",
+        "digest": {
+          "sha512": "b6d6c6ae143656ee84c965232466d6b36e22426cc0d0da9735612e2a02d46fa7db8f9dd4dc74d4f1230580fc0ba853bbc6735d23319c6f03a2b4a285f30c0c34",
+          "sha256": "2cd3c62b0ba3a4264d07e280610de89a23ac84df7a5bd3f08b48445f537ad269"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "lz4-libs-1.10.0-5.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "bde8133a9c84505c141adf196b82e428e309af78465dfe30c9fb5b8f8bb1ff6246094db53c4831999a439c7a862bd1e032e1f92c55c6a9c7a2053eb6d5a1a404",
+          "sha256": "ab16a9b57194e564bdad408f5f336671c3c0b4d8468807137ace2c0b7a3c69b4"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "meson-srpm-macros-1.12.1-3.fc45.noarch.rpm",
+        "digest": {
+          "sha512": "3974cab5d7b542c9a37a203d3d45b412bcc126f3b019ac5e623a5e8808556e614d3b9ed5a8c68f40a244386e11582300d8e52f933a1137b7b533f40586540f4a",
+          "sha256": "f87653a7a9edecd11db48bd6c04dc0494c0aea6db2707fb91495029108ca0ed6"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "updates"
+        }
+      },
+      {
+        "name": "mpdecimal-4.0.1-4.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "d9a25f12670984c16902c75cd85f37f40d508c1114d7169b1a23cb3057832c0787ff458a05842b46960a4ac8045fed678f4c17a891b36187ea87a5e802a6a338",
+          "sha256": "27d5661e3734dde39a290698b56b510d8d03bf632585864f1c2f47c7a7f52d10"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "mpfr-4.2.2-4.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "fa57b2a762db6be23544da19a2c13e117012c807f1e6c2adf9bf4ebb2565945898ff08ec478c8fd8f9fde34d4d8bb9104d9c46ee9650f42fcf45aa849dc6bdf4",
+          "sha256": "5ce38596ccbbc9e761d613916f0c8f767db431274e84e05786d18d74f7f28975"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "ncurses-base-6.6-3.fc45.noarch.rpm",
+        "digest": {
+          "sha512": "29b6e54f2d3efa041ea555699d7d6b5099351e32d3734f4fecd45bb74e948f7e7bdab7c872914425c19ebb53fc4b56763fa2971847537639b26efa740cd53054",
+          "sha256": "063beec6d792a17bfadc3802a31d3766fbee0ac6afea96f05e8b75633a5401f1"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "ncurses-libs-6.6-3.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "1b5e81c55bea5c14cf1eec2d16f9f49af9e01d0d561078d152570e7f37768099ec41f0273da35d113c542de5e101ce1d021da9b1303e9f8053b25a95d0e4a964",
+          "sha256": "bc8d79cdd67d96248c93bd1a3eec1e499ec2d1f96cb6922a709df6df06d5cd38"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "nettle-4.0-5.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "fee18accc0179bfb6a4d25fad968e2a141c9a5480eebab773e047160ac917998c95213ae251c631a304c5fec016594e37eea90da2f8c367b2d781173dad018b9",
+          "sha256": "c6e93f21d9b7e16078f2f057f3fd1ebcd913d02a030480550a396b2a774c46b4"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "ngtcp2-crypto-ossl-1.22.1-3.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "891a15f5926e401ab0eaf28d565b6553f1ed82dcf42c7491c3dade8eafbea5f12b25b4151e4e8e69e076bbdada384982303e780aeef8efcaa80ff18281a50462",
+          "sha256": "9306e5a00e6b6ec0f1ca0ccdc5914f4c89eb5625e68bb748fc2735051961f145"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "ngtcp2-1.22.1-3.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "cebbca70e19dd07d488a80025f3cf60f764558be3a61043a431de7c0534f06df321d03e1f9e8727befebdac98a40694a05d43cd97f71c37154e325f8a5bee0b0",
+          "sha256": "a21c80bb88fbe95320028e486019b3ad998b0ded2320b3ccc458773b4b07a93c"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "npth-1.8-5.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "e0120f01e5f6dd052c4dc47c36a50e626f3184b0469ea29b4f06b2d4a8a4530c04f480a9ebeec7c2c0de56818251b07675f300296d6566006e8163159ac856c4",
+          "sha256": "6c0590ed9a5f56e59affd65783adb921c2b496836e1786b6e1c4f0e6f45cccdf"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "ocaml-srpm-macros-11-4.fc45.noarch.rpm",
+        "digest": {
+          "sha512": "905b9963cd8facccb650796cddcb74d40be56c7d905ebd12dd6d118d97ff24ec3fdafb8b4f953f18034909026bbf81e9b8427b222fc3d5f7b6b2a90fad48d2d7",
+          "sha256": "73a45af0d5dd2118f2812e456ec9713b7028c74762b992821128d2f6acbafd86"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "openblas-srpm-macros-2-22.fc45.noarch.rpm",
+        "digest": {
+          "sha512": "a6a77093b67ab1b9e8d798769a76deff62cd2105f597e5058237a0c88fc81ad29f2b51fb73e2122a30964ea015cec7cf276b4c4c2bd2a127062941aa071f48f2",
+          "sha256": "366df3478c46ddff4b4f93034b01207c69429198da83dc599d22f8c46e55cb37"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "openldap-2.6.16-1.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "ce26c331a90c937f8392f01a59f18419971191edb40de333d9b05fdf9703f4b6637be0163d12dbf725b9b5efc668b9544adf8ca0931d3a74e2fe79a035129763",
+          "sha256": "e7b345286682ed6836c10164b9a7f629823f2860c25cf810d07b33ce75c1694a"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "updates"
+        }
+      },
+      {
+        "name": "openssl-libs-4.0.3-1.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "ffe6ab8c74d48e2f965b48ae51ef3fa0864c317ddfb7263f923aa900915a9d9ee9a8f5c2df5592452a2ef45caa9c9edb723135b385df6cceddc7e3a0cfa25e0e",
+          "sha256": "4f8ece27fdbdbf94ced234b088e1f9eb6f1e60cf6732a898c2d8ad156dbc86ae"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "p11-kit-trust-0.26.6-1.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "c7e8caaf37402fb3183bebf838759134c86f2d41344d66d45edaedf3647045b3d1d45320f9d1b8e0e865e58a4056662a7083940b61aceafe24b21aa4b71824db",
+          "sha256": "027ef3ce4552fac373fa6e222ad30dbef4737aecf08ce23cdb9642fcf8afdd31"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "updates"
+        }
+      },
+      {
+        "name": "p11-kit-0.26.6-1.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "4dfc16bd41e9a6ab9b70f5e8f732f738a0a030ad4a727ba775a1f062eed854fdbfa8a933296869805fdba0d5a372b825141623672938b5334cbb3018a0d20232",
+          "sha256": "4992335eb6c202dfa685f7460a829d0851281afa677483ab18cca84aed58fd53"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "updates"
+        }
+      },
+      {
+        "name": "package-notes-srpm-macros-0.20-2.fc45.noarch.rpm",
+        "digest": {
+          "sha512": "ae05da2c980d86c404eaa3e80d33430f462b4d13eba25d29725f586009e56610c11aa5112a6a6afebe379772d34b8913058f89951c39ee22db10839c10ff779b",
+          "sha256": "a12f25c672e269eebdf363ebd1568826995e8d6079339ce9e96c5469d39b43c2"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "pam-libs-1.7.2-4.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "64f602e0b11d9e7cdfaa1235e460418ee6110272c3354b6ce7cfd9fc0461c74b691bfb7e3f2b4f8e831995a50ccb3d930b53598e2d6c188339e842c0af533722",
+          "sha256": "72b1f17c4cd18fb0f6fb822d6f6c1fef805ffe01a4ff48c0dc76e8fc33ff948a"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "patch-2.8-6.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "7fd1c51e06f5a444ac1e796c84ff3386331f333fe034210422cbb0cb5c0b1299bf57532c605a6fe11d4660f2837d9b04d630e35dcc8314383c84a9a9e538bc0b",
+          "sha256": "64bd5fa8135b2f810398bfc4a5e8459d359143ff84293600bc347815e93828bc"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "pcre2-syntax-10.49-1.fc45.noarch.rpm",
+        "digest": {
+          "sha512": "8debd27a806a2267bc5a416f068b1a42aeba1f4f7eb83899137171ebd36fd3c807ddedfef82f759798be60292977b528885dc79649ad5ff342d35247ddf0e6cf",
+          "sha256": "b3ca8da7a8d98226a70871ed16a45e0a10b06db4d07ce30ee2a03d583603d2a0"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "updates"
+        }
+      },
+      {
+        "name": "pcre2-10.49-1.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "fc55553071d92a07587cf396546108d4eb3c54f76430b0d2a3c7301fdf01701ea6bf022b70888959284a07e2764011132b75109009c493eda2bb1d4288ce0de1",
+          "sha256": "178b22ce6b2215257854742b8de5c37d78f50aa4db364d7088a3fc6dd3fbdc7d"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "updates"
+        }
+      },
+      {
+        "name": "perl-srpm-macros-1-65.fc45.noarch.rpm",
+        "digest": {
+          "sha512": "0a9bf86c4b28d51d936c80741a3344fac8a7d5ec6de561f611305bb059ffcd418eef527da4123fd514a194842fb0633c4c01b249d2823ea6d2327409ff81defd",
+          "sha256": "195951557bb5f64fb4b0b91ce20fe5c4bdfbacedeaabae1405c1086b20febb27"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "pkgconf-m4-2.5.1-2.fc45.noarch.rpm",
+        "digest": {
+          "sha512": "ef3648fbfd644c9b6c7eb7e7412c9b6d7a155cf8c821dd26b818d4445c145c29afaa978f9a65d998096fe2b37f4589df7983672af59d21c1f5a8b9297aa20743",
+          "sha256": "3ef180886cf97f9548b91c11fc0ee59a117495897d9b0417813a9fd2b801487a"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "pkgconf-pkg-config-2.5.1-2.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "eaad4c8f65e0e83705dc60af07a84667152921750cc386c7c1cfb887e0686b86350995dc0ddbdaaa513e943573f22732db81166e13b59e68be34ab15a5380c87",
+          "sha256": "86c81c3767c2c6e4e31717f2d7301fdac652f893408029b3efa3a4ddfa25f393"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "pkgconf-2.5.1-2.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "3d92044408d1ae23887ab8bba9802576b8737e8a7c6e0c5fe0b1d75b7bff5ef4fd136c116854c3da7301932fd64098c57aa3d3520aba931273a6cf367d01ba99",
+          "sha256": "49496a83c78e73dcc4226016b58c29dd90ccbbb6a3972df547fbee62b7c8493d"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "policycoreutils-3.11-2.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "f95c37e3ffc7f7046c3458fd35bcd3dfd7e08748550c6c1e0dd20d2ff92c6ec96ceed98fcfddb839dcdb66bb2f1797a515366b3006f7421c11de57c561baf5f5",
+          "sha256": "fb23bbe2b3ad4cb35c8de0bb3a69283d4c466d82709f65bd2a8fca8a9c1eca5c"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "popt-1.19-11.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "d1ef43b3e9c160090106eb5c264218c4a14bf70de172b1f5125f27ca3f345a9b6c1a0c925836fdb2d8b6ea82b0c11663e4510f628d1a5d4b0dac7a2321d81d67",
+          "sha256": "0babd1d4fa19b3a5d68c71c2962e0f57345126ee42d7e02acc3b5def7399fd76"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "protobuf-compiler-33.5-7.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "bd382fbc96c8c50834fe90c339183392b088905f40d08101b279de4b2891b15960c27b09822204f05ae52b04eeb6ba23fc20e4bf9a951440d0ae1ef851eb9ad9",
+          "sha256": "0ec9aeee7be465bd6680612d28cb9ef4c911455a34b6793ba8d4e5e88d8d0749"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "protobuf-cpp-6.33.5-7.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "be95165b042dbb3f21b3b6739b8b21f08ff81c5a2326e6d1ce21d8b9c0ced0a1103c09c028ce1c8f80ef89e8079cffcddea4937c96da8126eb92f09a2b9a75d7",
+          "sha256": "54a17af06ef19151a68902430a225fe8d210bcfc539d2e0890918cacd6a06dac"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "protobuf-devel-6.33.5-7.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "a3f4268dbd42783f75725d2fc85ba592694d2ffb1ae2c2410ffc652ba8c6a13bf38fc7c368bb57160d86a15c6d3cbe35b102aa732ddf2fb711a4d15c18c4e89e",
+          "sha256": "7635f943bb12098cd9eaae9c27415e00935739e5f64181600664c124bd75c7da"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "protobuf-lite-6.33.5-7.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "0dd8a4268439c95f676c8b62d13ce52782b0e9a3a68e1bbd1739921ec164c03896529efb9ab74c3f9fa9052850adb0f377f48a354e6933daa06ca710a44ff34c",
+          "sha256": "2826c4c6967a762f545165f663f49810cc950be27a1c492b849a9e9ec26ff3c9"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "publicsuffix-list-dafsa-20260624-2.fc45.noarch.rpm",
+        "digest": {
+          "sha512": "45096bb2a8392e3b97cc48e4066f660ff0a88cca07a6a3faabcd39facebd9d977429e85a645d9888b2d3c5b62c2c6761f6128913aa207228f6030c0a6f215f83",
+          "sha256": "74fd5f90860a2bc3edd5feb4b97628c6beeab9d480ad0b72dcc4acf9f5c5df0a"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "pyproject-rpm-macros-1.24.1-1.fc45.noarch.rpm",
+        "digest": {
+          "sha512": "097cedc7934b2628ee774f832d75ec4161c5f1c467a37f5e8b37992ba11127b6fae001172fc83f76258d16503db876374d13397d4a2b8146a80d56eaa16b8138",
+          "sha256": "70c3d58a1c90cc3a835b4b379f74183b3a674b1934720690e67f8cbe7daec585"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "updates"
+        }
+      },
+      {
+        "name": "pyproject-srpm-macros-1.24.1-1.fc45.noarch.rpm",
+        "digest": {
+          "sha512": "7bef4ef35506c269fcef58faee95c2b4475a6812cb611339f9253c77a040e2628f91f8b9885ba7c6f6d208e23d0072a3b4aed97239448f9afc98c96d9551bc1f",
+          "sha256": "7bfea30f6f66794762c02a856f733ba674bae23a653a0d1c7b66080226c1d11c"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "updates"
+        }
+      },
+      {
+        "name": "python-pip-wheel-26.1.2-5.fc45.noarch.rpm",
+        "digest": {
+          "sha512": "2ee122bea80fd2274829cae0a00ace8daad94ea850c80663bd1c4ab28d176c6cdc52e29838003abb2138013a163031fbdb82b919eb23e08a743f8765bbab4340",
+          "sha256": "f93313670cd7a8116c52a828bffff6ff40a8861695ec53893e492155c08bbe2f"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "python-rpm-macros-3.15-2.fc45.noarch.rpm",
+        "digest": {
+          "sha512": "d9092b3817f3788d58a18999a9deb97b6270a0170f0998f217e8422a509b0b529a34c7900c626aec81f8c6eb5ec028baa7ab224ef3b4f03becda1ebd22c095e8",
+          "sha256": "34d41219b4210e7bc383e9dd2341ef37dfdbd8677fc2550ce4aad61b82d79dba"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "python-srpm-macros-3.15-2.fc45.noarch.rpm",
+        "digest": {
+          "sha512": "5ace3640ae8df8a5c68f0cb4d4a1d5c33005fa29fd242cd54f0e0388c44571d5b9ba081812d186bd1f978b02ff91b4f986233496055d6b3435ce831877afc5a6",
+          "sha256": "de405f8e5f3f90b5bf6e787c19d9bbbbdf7e166281a06694f014a64293182d1c"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "python3-devel-3.15.2-1.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "8dba994568819e6b87c6babe5ea817565ca92373e0fbcf84e941d1ae92d97196159f30f2a9b09dd02231b2bc9216e5839f764efcb78914fc777aefeac37f2bad",
+          "sha256": "7de20ca59d9cdc9fba1ac2709e467922d8e744715572f7722850bea1ee4d6f35"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "updates"
+        }
+      },
+      {
+        "name": "python3-hatchling-1.31.0-2.fc45.noarch.rpm",
+        "digest": {
+          "sha512": "28a7659ca7873d49d034ac293760fa01b44b970dd188b02f99beb9e7b840ef7e5887c6bb9b390318d00ee287b4e8d51dc42cd4daf1060a38743de0f183a8db7e",
+          "sha256": "cdfaba87a5a2cc0d862d7f20e02cd812a9135a4ccb69bdb785af525f230086d4"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "python3-libs-3.15.2-1.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "cbaf239e02e353de88f000fcd78382f3bcde58e80ebdf5383e9c34ab58e9e5a062ac8d5508e02e656fab10bd6cfd15bad2459e6b7376c12c7e98840643e7c6f0",
+          "sha256": "cf21fa8f6d54c0d596fb973b0e810b7147de4e6864a721f96e74c0e5fa3dc6d2"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "updates"
+        }
+      },
+      {
+        "name": "python3-packaging-26.2-4.fc45.noarch.rpm",
+        "digest": {
+          "sha512": "f5131e1b6bcb1e6c9c4fd25d8f095873bd13f40d63823e52ceeaa70f779fe8485eeb4ff6dd59759fcb5ada48f75346f76f87ec9ab6fdcfc89b1d12d7d872322e",
+          "sha256": "918f3094b03aca25f71ca326272b11946768dd0749435458fb5fc4d9f1ef2e64"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "python3-pathspec-1.1.1-4.fc45.noarch.rpm",
+        "digest": {
+          "sha512": "b7a446f1201564a54b682ab1c9b7fbeaefd18d871cbacca4cf8a36e1cb4dff8cd86ef06beb25e3f54f474b468e76df9d91b1d3404f40789779d5b5758c085df7",
+          "sha256": "ca7a525013fc6b4ac51e9a2d571f83903ecca6c5c9918b53b7b0c5fc750960fa"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "python3-pip-26.1.2-5.fc45.noarch.rpm",
+        "digest": {
+          "sha512": "3e165d954fc22942722f3d5c766cdca5c426bca04f06301ba05f87d54a2551ca4404e9f797412494d40c1ae68b2b839c5afacd343c464597a5171e963e14c3a0",
+          "sha256": "38972bd0e50cf8f57282a51a609870b05d681d76557143019a6b4e468931c6f5"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "python3-pluggy-1.6.0-8.fc45.noarch.rpm",
+        "digest": {
+          "sha512": "e81b51ea8b3ea15c79732956ee2113e29c5d97c7e2390c4b4630b57ff091b9fa3c281671915b574c008354f007019300ba72f2884b6b3a1842f91db7420570fc",
+          "sha256": "aa6a548f69ba59e13a553166cf07a6dc8e032de8bc186adfa2536efbd4b8d20b"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "python3-protobuf-6.33.5-4.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "6ea61faaf93ac0aa02b16c20331347c7c1be7a4411408db845f5cb1df7f9d7383124357d737444fc5b01503340f391064de806a5eb720449107bdb3adff26a67",
+          "sha256": "e65876be5e3060c3e8b36312c25b4b89eca2c98f40cd19e94d7559127cb3b9bd"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "python3-rpm-generators-14-35.fc45.noarch.rpm",
+        "digest": {
+          "sha512": "f0623e34596143ab7ea2f42680fd724f4355f3f0ca0ccbb7c962fb7343c65894f2779d77a0de20d0096cf8df4676ee196db9bbfb84c4ba7046fe738e184de8dc",
+          "sha256": "a86d59fdde25977e84e4db22e2d4e773c2ba1f0b03c157fd146f3b32a6ff2c77"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "python3-rpm-macros-3.15-2.fc45.noarch.rpm",
+        "digest": {
+          "sha512": "1f7cb6d0291c33536f0e8255f9d13c5d370431bbbce9cf593d6d8d7537248cb4ca27158cc8ddee3e54d66f1d444ed0dd2afbc693ee09535180c9ae4a70318530",
+          "sha256": "a22cd6f6e41c1bcb7a7fc98b9836ea42d1ae8db47c8eda53fd701851ec96cb0e"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "python3-trove-classifiers-2026.6.1.19-2.fc45.noarch.rpm",
+        "digest": {
+          "sha512": "87191d167d440db500803d9c72d777043ebad5ceb13a531244305a7df9781b2373c8e58c284bda15e206a887bfcf5ca0e3a4bdd201dd548171ed814fe8d24b15",
+          "sha256": "b1568443820113d3de1c6f51a22890b1f908d793390bb7323ab0d26f2fba8ccd"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "python3-3.15.2-1.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "fa1f9d2b88488fce7e7f44002547861f782cdb1ded37a19721f1d49a70a0e5c9cf8878c3881a0f039478992ae08d6db290fcf013fba96d7cd2bf7c13d0fd4c88",
+          "sha256": "95c4a51c0e68cebadc5905ecf684eafb1f2c357615e5a37bc903cec414458709"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "updates"
+        }
+      },
+      {
+        "name": "qt5-srpm-macros-5.15.18-3.fc45.noarch.rpm",
+        "digest": {
+          "sha512": "657e858bf9fa7e2f64ba60181a543fbcfb078398c2a6b9994a933dde5d1a1eec9e5aa4c57f1cd74095257cdcac98fa837b9ff5047bbd1aa6c52d54ec93b2270f",
+          "sha256": "7a6ea370d1b0ade487612001d88707efa192b996ecf61bdf3e23699176e57a84"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "qt6-srpm-macros-6.11.2-1.fc45.noarch.rpm",
+        "digest": {
+          "sha512": "c981ab6487bccdd927cf813f765e6a898dc0ccbbffc7e01bd0a7f6e53328f455e28cbf81ab54fe5c19718fb398a9ea577347d3adcefa4975591a5d7e7b92dd18",
+          "sha256": "976a6b603da6a87ff98f1afeafaade6d9daae03cd11ff3244f7fd0832c71a056"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "readline-8.3-6.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "5918a5d007fce37a83e7f34c78e3e13f4ba1dbbcda186cc7a79c53a26c0ff61b96f0e7f6368a5aa4cd423ee4086245b6447d1b376d8870ec918d1a18291eedc2",
+          "sha256": "f47c0a94e9f775fa5711bada265880af7dc7d3de6404b817c94bc4bf9a8522ea"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "redhat-rpm-config-345-5.fc45.noarch.rpm",
+        "digest": {
+          "sha512": "3cac8613ddd7d6a7effdd16059f527c992757dc200d8aa1dcb8cd19ca0bb4be35dd6683e88d8b471beab7a17c8c5b098263750b1b9c6ccca6d48e454a422bf1e",
+          "sha256": "bbddf47a4c28e3e59f0ade33b5058f353102f9eaf190f5e26404d5c08d0946c6"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "updates"
+        }
+      },
+      {
+        "name": "redhat-systemd-presets-common-102-4.fc45.noarch.rpm",
+        "digest": {
+          "sha512": "3f1cff0113a59b8df9cd90991c40ed91f7d0338e7dffdfcd3bc532261e01bd1da7aae07031d112cded014f06296e535f8494072c95d101de98b8211b0922c84d",
+          "sha256": "db9facc5cbbb16b66832cc2b9883d8a0b0c96bab5e440e07b651b40c9b4e9c0d"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "updates"
+        }
+      },
+      {
+        "name": "redhat-systemd-presets-102-4.fc45.noarch.rpm",
+        "digest": {
+          "sha512": "0604658cb9798255c423d65926f4278b46b24c920cd9e545424469735bde73be9bfa2f3208644165cf2b91f915a21225207d7d1e144fda627e9b2120f1d764a8",
+          "sha256": "3510fd0345a49bc0ad7945801ba639c5292d388e2fd40a3aabefcee172fdd03e"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "updates"
+        }
+      },
+      {
+        "name": "rpm-build-libs-6.1.0-1.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "f9e8fe1a5d22e578d5c6e1ec727fe036d69b3368feca1739a4f164c80cfad08ea4d9cb6062de9ca010f3d304e6740124af963e4a30b82c49cbd33f375688182d",
+          "sha256": "53f062fbfb89eec5b92da8ec7c9f729f3283aeb946dcaf2c5754a91e723daaae"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "rpm-build-6.1.0-1.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "da9cca5cf21673b993c4287be69dd509c57240dc976597f0135cd5781b94128ad59ea70fffa825a2444e9127c788fdb973d71b83aa38e515645dc15ec520f1d0",
+          "sha256": "6083526a0ae6f2aa1e29c3227a12e303886e5928b0f3dcb2176a100cada56ee9"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "rpm-libs-6.1.0-1.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "4a2dedf1832f246de4d19129ecc7de15104dd70ae8d44a5eafd83f128d20a23f622677cde2cad56251f7c33e49370e64ea862e30c4203e20e7b68a72dadbcab3",
+          "sha256": "593ac4e14b0d0a751d2c25447c73f32ebdf763681ae6706ba39c60facee5fa54"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "rpm-plugin-selinux-6.1.0-1.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "ad2ceb0918d4b777885e07834c47fc3ee672badbcd3a98bbd6f45c4927bee125912fca08e58af706b9c79d208d1ab4dd8a86b71abdf9c6abe929651e328380e6",
+          "sha256": "783e1bf495d6a6cf8694fb194558a2a795d9f9c5829f5ab94a87af0ca2e8ef99"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "rpm-sequoia-1.10.3-2.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "7549d3cb88f3d17cd1b6103cf0905ca323c7f7003f6996bb65970e662df857c14b0e7872699acabbdb38026c47a2ce24ccb7592b14d645493e940f535c3ed2ab",
+          "sha256": "8b788f94825db6811cc56b55b5d3b123581bbe004aa0c4bc0d0a1886b318e0ae"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "updates"
+        }
+      },
+      {
+        "name": "rpm-sign-libs-6.1.0-1.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "e57a4d8e663fc78d316cbd00eb00f6853050c23c1d900a1440dc50b2ce0495df24c4eb95c21e721872bd84e596873d9d5d6dbb7c0cbaadc827d00972cc58f144",
+          "sha256": "00fb8e1f5f9c40236cbdc7d2558b352f3718884b879350c712a52e1372176302"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "rpm-6.1.0-1.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "658709b6614dea1c405e85db979a5ecee156b954f6ed8c1f314244f385df6d62ebe78fc652716afec8cae323a2a3d9e6d60b705c33057ecf6d684d9ba56113c2",
+          "sha256": "66edce4934561479a2a2ba198f663ca629c751ad465b1e59640f8ccdca1e27ce"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "rust-srpm-macros-28.5-2.fc45.noarch.rpm",
+        "digest": {
+          "sha512": "1c1df4fa6d82c8718ccd6e1dd1c6b812dbdb055b6ef52285cde494df68c36e648b91fba1346974af76e69484b6458c8590cfa2cf264d0e601b77c3bbbad0715b",
+          "sha256": "a58ce1036c27ac26fba581e590a1776cbfdaa4185ef08c6f36944ceb40b3bb66"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "sed-4.10-2.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "fb76bbb3c7c77f0d6d1559dc872f075085300b552fd9cda5c0232dd7148706341a29d7b1315c2abbd6dd1285c74d5ee186d3693752e550205987791d491318b6",
+          "sha256": "0081c2c0aac4d0ab284b103eb7f36af331089cc087c2119172079f097c06c24b"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "selinux-policy-targeted-45.28-1.fc45.noarch.rpm",
+        "digest": {
+          "sha512": "4a8c85df4e1a9e4f2643eefc4312d9d8f8b7aea3f296ceb72de08c5b445f80601b7d6d1c0a49d949261255bd66fc7039dc80716ff421c28d0c3e81d172a157b8",
+          "sha256": "a511442f97a601c1cfee5f3904f75c5d93c770ca316c0ef36d3cd0eef2a820e7"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "updates"
+        }
+      },
+      {
+        "name": "selinux-policy-45.28-1.fc45.noarch.rpm",
+        "digest": {
+          "sha512": "c5c4839575742ba9a55bc27ebcdb702678bc608b4d0fa28cffed011a07a06f99fde6d0227a6341ebb851a368c374b504c1373743c082147d9bf383f0aa1fff9e",
+          "sha256": "41989110b9284146e4b2ecedd0ce7f005abae7d4efeabe2aaa560a17149f69c5"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "updates"
+        }
+      },
+      {
+        "name": "setup-2.15.1-2.fc45.noarch.rpm",
+        "digest": {
+          "sha512": "1dcd1b3d7d6eda3ad49ed972bcc9c4c34ab75febfe216504e04073ce223605776e61e813702a78f4ace1505c41a289628b87103fd04a9d0b5d0687c953d65d43",
+          "sha256": "80aa3968208e0d221e2481e02266a741ff853933afb4a89795ca49433b9bd92c"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "shadow-utils-4.20.0-2.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "a5e8ec3386ca97545a761395d73d3de9e900a6c77a30a41a8537b001dbd1f48705f00199e078eb4fa439d11ee7046842e41c05cbb7e8c8e9bc9aac5c94724635",
+          "sha256": "4639e163b9f144ddfe647e5f76d63de36353eea025c08c77ba3133e4b0ea6320"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "sqlite-libs-3.54.1-2.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "ed9862452d585f744f4e7b86958455644bc7f159955181363eee16029da569755fc723bd6a1d9fa05902a254d2d87ff522c9657c201e2bfe67ba89aaf202cf1d",
+          "sha256": "5bc6fb8d9a70a52c4392c95e0f4f47ad900c03260e6437230ccb8d56605be17b"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "updates"
+        }
+      },
+      {
+        "name": "systemd-libs-262.2-1.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "bfa4d89a822f818268aa209df000aaab2545673152ef4231752db7a84ecf46415707c78c0992b66d9ed0c6f0f47ecb8ca54d6eb702e2e562ab9af129bde2f01b",
+          "sha256": "4bf1fbda6fb652a2fa8d55b1dab586a56a4653864fff1ed261f6ec0c7b1c0b7a"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "updates"
+        }
+      },
+      {
+        "name": "systemd-standalone-sysusers-262.2-1.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "ef7562194d06ce7ff7cba4bfe22eaae3c4da7ee0f11f988b8647ef47e22c40475c405c6715ffe5776d19e388aeb8259b125c0f61c16dde62529affad976b97d5",
+          "sha256": "dd09d825d701c68642becee5fd7cf0e63c5aad17539d528918d3168ee6d99c29"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "updates"
+        }
+      },
+      {
+        "name": "tar-1.35-10.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "7d06ff13e0ebf6df542d84eb5a1b2ecc902a1f3f20fd3449a8a8dfb2071c8f688f78a8537980675f9309fe506cd7bcb1e83e957b6a26b0c589a05d3115ea810d",
+          "sha256": "9376febe883cefa8f2889abec85000a221b05c90c71405f593760e2e8596fed3"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "tpm2-tss-4.2.3-1.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "ede67fdc51a55661537793ede81c2ed5c46b41d9c2bbafeb2319967ee8d9a5785439eb8144a6a082f2e45c6f385e4f2059979714b489e357859bc7ed373069a5",
+          "sha256": "9ab26accf2d55ba2b08df16ec9244a57c61085cb3b2968d2c2164e67b37bf735"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "updates"
+        }
+      },
+      {
+        "name": "tree-sitter-srpm-macros-0.4.6-2.fc45.noarch.rpm",
+        "digest": {
+          "sha512": "d8f4b5934f8eb0d816adfd036c39bbb7d4055d92a5fda090915e2c0daac1e1da8b5190b8da9c24c806fa1d8251f5e7c8aa8be8553d8fd78c605d417eef06d7d8",
+          "sha256": "59546a786f686d3d40749525b990e94872d97aa7de06964d27ab436f736d3410"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "tzdata-2026f-1.fc45.noarch.rpm",
+        "digest": {
+          "sha512": "f380a20f82f161f08d5c24189a283bd588769b88e7da3817caa476a08a57fc5f562cd18968f0563ecbee6a3517b3041ce43a40b3f160510f600ccce8c0eb3244",
+          "sha256": "75b58b3ff5675de1ea0414f65cf13de167c00a2876ab8f3332ea42237b7231ce"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "updates"
+        }
+      },
+      {
+        "name": "unzip-6.0-71.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "57e88997a6c62d2f2730a5a8b0e442f5ea068b8deb7869cb47e778fbb7e797c9b6e4a58d8dca191d789eaa683b3dc4c59804a6aa170eb4985500628cad65d36b",
+          "sha256": "bcc959eb44aad1c77760ea27a217f559f2f0271a786206ca33a48da654bc1e2b"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "util-linux-core-2.42.4-1.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "69d062ee06c5c2ced1bedcf9348abc1970d65931bfda0d3dc11188f69b43e27a0684aa2dcda8a48b332ad4e398f6f869a87083f9e8a9fc825baf3d83f2026583",
+          "sha256": "73a8969f900ee6eb2bb7d278827d73264011c0b660f6904b2cfc8ad3768f9593"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "util-linux-2.42.4-1.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "82a9fd1c366d00971bade0b06fa7feb3b4dd5394a1720bf3f85327489991c1ff25369df0c8d11de42591e2d8a0abaa2053b9f14268449ffd4770550ab87b5ffc",
+          "sha256": "878906d2542c4ce81b0939c231aeba9b464c252d230b1922f66ea965ae3cef99"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "which-2.25-2.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "69dd04eb78b4e607d0e65bdfd634d9813c04c4fe9d7717fe761b0f42458b48d8736447a4a53c67451aa0aaa6bee671c9bc6ff2dedc32e00aa93d453bfda22168",
+          "sha256": "49452e8afb6a31368610447a3ec5f78dbe3bcadfaa7af6b56e6a24ed1ab2e160"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "xxhash-libs-0.8.4-2.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "29973976ae2b71b839ec0e980c4787d91757ea428ff35d4213601120328fd02b26efcfcde5e4db48feb6a809eb89eb252da2e5f732fbd99538d91aab4c311c94",
+          "sha256": "50fc4addc953fa4656f1952cc91f401341ab7336cd854a9fae4ca1820b6635f3"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "updates"
+        }
+      },
+      {
+        "name": "xz-libs-5.8.3-2.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "6248ee0f457ae2f73f3d1175c43d0fcc01dfa5ea00c5ca517417260c8cb1ed8d70fcbbae4ba977bd908bf2611527a77d91b61175f27fd2f39f5293c055d2e358",
+          "sha256": "587c17c60ddb7fb1553064c2533cf80a7ff1d7b2ad215cefe6e7d587a21109a5"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "xz-5.8.3-2.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "d2b687dcc966cfdde783bf8e00205c5a49f9e7b5de76bf35a53c2ca58c08013ff9f4b07494be128528ce3c9a0f80cfc53fd135cf7f44dc990e4d4714011679ae",
+          "sha256": "47eb91b7b870716aa6fc177ea883fed67e3c091c06bc772c6e2261edbb0f940c"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "zig-srpm-macros-1-9.fc45.noarch.rpm",
+        "digest": {
+          "sha512": "9810cc614481817cee77b2cd9bb6013f22031e7c6880841b9ac6be8f77a2925dffc2987736449240f2c1cec1fc54f8224d56bd797cdff40d78c1e7ba8697c222",
+          "sha256": "a3219b98bc197471d7a15fc7819b6863040d620a3e323187d6f3807dbf369975"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "zip-3.0-46.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "fa899ebf68bdba52b334acd7784b101f5671b4ed54654ab8b07d3f866864a24802bce980ed4db2de03d599dc2f041f317aa0b33ed137fff9d28fffe4db346129",
+          "sha256": "87285665962d766a6e40515a801646217b2ea746399411cb82a12b43ecc95083"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "zlib-ng-compat-devel-2.3.3-6.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "8dbaf5ffdd16c3b5171ec62a67ae08d4783c52f592ed353926111dbfb88f849e08821c44d74db1dbb1e214ebd770e136d4588ca08b413f996defa305a972f227",
+          "sha256": "ea3cf02979f8726e00f27b62e17d54668e5142bd8095be406f179380258f73fb"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "zlib-ng-compat-2.3.3-6.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "182559d851beaed1221b8737f4a57a994010c4a6b997214321642676643a1276e618f46d37dff6ffa11f89c6ddc0457460cc52753ea1648f3c6c1c51e1c1e60f",
+          "sha256": "1bab05fecdd71fc4a946852d83405f238c89cccb63987c0941c7f2f0184a99e2"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "fedora"
+        }
+      },
+      {
+        "name": "zstd-1.6.0-1.fc45.x86_64.rpm",
+        "digest": {
+          "sha512": "46fee062e3896ea466f2355321a58f4ef4bdd16bcc8be0a223682d96e4071403e5ea5681c2e18d869e817b63befc408d0893b690e100da48f86335960fbef58a",
+          "sha256": "fdf4180106732a6a4689a47cb3ac6dbedff0234b6641a01336f188cbcd0ccb5d"
+        },
+        "annotations": {
+          "role": "resolvedDependency",
+          "fromRepo": "updates"
+        }
+      }
+    ],
+    "command": []
+  }
+}

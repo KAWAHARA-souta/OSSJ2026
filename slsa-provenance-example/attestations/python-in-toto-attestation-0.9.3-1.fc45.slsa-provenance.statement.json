@@ -1,0 +1,31 @@
+{
+  "_type": "https://in-toto.io/Statement/v1",
+  "subject": [
+    {
+      "name": "python3-in-toto-attestation-0.9.3-1.fc45.noarch.rpm",
+      "digest": {
+        "sha256": "ce2e019cd68ffe1d53841f67236cd59dcf90e40a4c18a934db869874f9dbca76"
+      }
+    },
+    {
+      "name": "python-in-toto-attestation-0.9.3-1.fc45.src.rpm",
+      "digest": {
+        "sha256": "2aa968132c2a2685a5dae3fbb0724fe749fdbaab2a3a7f4a87961496ed9a8475"
+      }
+    }
+  ],
+  "predicateType": "https://slsa.dev/provenance/v1",
+  "predicate": {
+    "buildDefinition": {
+      "externalParameters": {
+        "mockRoot": "fedora-45-x86_64"
+      },
+      "buildType": ""
+    },
+    "runDetails": {
+      "builder": {
+        "id": ""
+      }
+    }
+  }
+}

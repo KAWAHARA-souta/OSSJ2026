@@ -1,0 +1,22 @@
+{
+  "_type": "https://in-toto.io/Statement/v1",
+  "subject": [
+    {
+      "name": "python3-in-toto-attestation-0.9.3-1.fc45.noarch.rpm",
+      "digest": {
+        "sha256": "1ba50c8a36990317a60f6b87628a09a79b5ea6af382357fcc6ad4771f639429b"
+      }
+    },
+    {
+      "name": "python-in-toto-attestation-0.9.3-1.fc45.src.rpm",
+      "digest": {
+        "sha256": "26b53a2cf424aebe19451f2504d18efb171071f32a5911dcede007abf4b4041c"
+      }
+    }
+  ],
+  "predicateType": "https://in-toto.io/attestation/release/v0.1",
+  "predicate": {
+    "packageId": "",
+    "purl": ""
+  }
+}
